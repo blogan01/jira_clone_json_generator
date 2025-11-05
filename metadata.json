@@ -1,0 +1,5 @@
+{
+  "name": "Complex JSON Data Generator",
+  "description": "A tool for data engineers to generate large, complex JSON files with nested data structures using a public API. This is useful for testing database ingestion, object storage, and data processing pipelines.",
+  "requestFramePermissions": []
+}
